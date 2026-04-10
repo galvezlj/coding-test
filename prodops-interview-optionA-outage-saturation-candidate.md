@@ -9,7 +9,7 @@ You are on-call for a production platform. Users report intermittent 5xx errors 
 You have one mixed-format log dataset and must provide a fast, reliable incident assessment under time pressure.
 
 ## Input Dataset
-- `planning/Sprint 34/tickets/sample-logs/prodops-optionA-outage-saturation-logs.txt`
+- `prodops-optionA-outage-saturation-logs.txt`
 
 ## Your Tasks
 In 30 minutes, produce:

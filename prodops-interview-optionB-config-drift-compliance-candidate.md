@@ -9,7 +9,7 @@ You are on-call for a production AI guardrail platform. Users report latency spi
 There are also signals of configuration drift and possible policy bypass risk.
 
 ## Input Dataset
-- `planning/Sprint 34/tickets/sample-logs/prodops-optionB-config-drift-compliance-logs.txt`
+- `prodops-optionB-config-drift-compliance-logs.txt`
 
 ## Your Tasks
 In 30 minutes, produce:
