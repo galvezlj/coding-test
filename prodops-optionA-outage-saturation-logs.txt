@@ -1,0 +1,100 @@
+2026-03-18T09:53:04Z level=INFO service=auth-service env=prod event=token_validation_ok count=205 window_s=60
+2026-03-18T09:53:08Z level=INFO service=elastic-agent env=prod stream=infrastructure-logs shipped=93 dropped=0 retry=0
+2026-03-18T09:53:13Z level=INFO service=worker-invoice env=prod queue=invoice-jobs lag_ms=315 processed=46 failed=0
+2026-03-18T09:53:18Z level=INFO service=db-proxy env=prod cluster=aurora-main cpu_pct=38 conn_used=121 conn_max=500
+2026-03-18T09:53:24Z level=INFO service=finance-api env=prod region=ap-southeast-1 req_id=fin-pre-0005 method=GET path=/v2/reports/daily status=200 latency_ms=321
+2026-03-18T09:53:29Z level=INFO service=orders-api env=prod region=ap-southeast-1 req_id=ord-pre-0005 method=GET path=/v1/orders/summary status=200 latency_ms=141
+2026-03-18T09:53:35Z level=INFO service=payments-api env=prod region=ap-southeast-1 req_id=pay-pre-0006 method=POST path=/v1/refund status=202 latency_ms=227
+2026-03-18T09:53:40Z level=INFO service=api-gateway env=prod region=ap-southeast-1 req_id=gw-pre-0006 method=GET path=/v2/reports/weekly status=200 latency_ms=356 ip=10.20.1.13
+2026-03-18T09:53:44Z level=INFO service=k8s-node-monitor env=prod node=ip-10-0-2-17 mem_used_pct=69 disk_used_pct=61 cpu_pct=46
+2026-03-18T09:53:50Z level=WARN service=auth-service env=prod event=login_failed user_id=u-106 reason=invalid_password ip=45.88.12.7
+2026-03-18T09:53:55Z level=INFO service=cloudwatch-exporter env=prod namespace=AWS/RDS metric=DatabaseConnections samples=1
+2026-03-18T09:54:01Z level=INFO service=worker-invoice env=prod queue=invoice-jobs lag_ms=299 processed=43 failed=0
+2026-03-18T09:54:07Z level=INFO service=db-proxy env=prod cluster=aurora-main cpu_pct=39 conn_used=123 conn_max=500
+2026-03-18T09:54:12Z level=INFO service=orders-api env=prod region=ap-southeast-1 req_id=ord-pre-0006 method=POST path=/v1/orders status=201 latency_ms=188
+2026-03-18T09:54:17Z level=INFO service=payments-api env=prod region=ap-southeast-1 req_id=pay-pre-0007 method=POST path=/v1/charge status=201 latency_ms=214
+2026-03-18T09:54:22Z level=INFO service=finance-api env=prod region=ap-southeast-1 req_id=fin-pre-0006 method=GET path=/v2/reports/daily status=200 latency_ms=315
+2026-03-18T09:54:28Z level=INFO service=api-gateway env=prod region=ap-southeast-1 req_id=gw-pre-0007 method=GET path=/health status=200 latency_ms=21 ip=10.20.1.14
+2026-03-18T09:54:34Z level=INFO service=auth-service env=prod event=token_refresh user_id=u-551 status=ok latency_ms=39
+2026-03-18T09:54:39Z level=INFO service=slo-monitor env=prod service=api-gateway sli=latency_p95 value_ms=412 window=30m
+2026-03-18T09:54:45Z level=INFO service=worker-invoice env=prod queue=invoice-jobs lag_ms=309 processed=48 failed=0
+2026-03-18T09:54:51Z level=INFO service=db-proxy env=prod cluster=aurora-main cpu_pct=37 conn_used=119 conn_max=500
+2026-03-18T09:54:57Z level=INFO service=finance-api env=prod region=ap-southeast-1 req_id=fin-pre-0007 method=GET path=/v2/reports/weekly status=200 latency_ms=338
+2026-03-18T09:55:01Z level=INFO service=api-gateway env=prod region=ap-southeast-1 req_id=gw-0001 method=GET path=/health status=200 latency_ms=23 ip=10.20.1.10
+2026-03-18T09:55:04Z level=INFO service=auth-service env=prod region=ap-southeast-1 event=token_refresh user_id=u-102 status=ok latency_ms=41
+2026-03-18T09:55:11Z level=INFO service=payments-api env=prod region=ap-southeast-1 req_id=pay-0001 method=POST path=/v1/charge status=201 latency_ms=210
+2026-03-18T09:56:02Z level=INFO service=orders-api env=prod region=ap-southeast-1 req_id=ord-0001 method=POST path=/v1/orders status=201 latency_ms=178
+2026-03-18T09:56:44Z level=INFO service=finance-api env=prod region=ap-southeast-1 req_id=fin-0001 method=GET path=/v2/reports/daily status=200 latency_ms=312
+2026-03-18T09:57:06Z level=INFO service=worker-invoice env=prod queue=invoice-jobs lag_ms=320 processed=42 failed=0
+2026-03-18T09:57:55Z level=INFO service=db-proxy env=prod cluster=aurora-main cpu_pct=38 conn_used=124 conn_max=500
+2026-03-18T09:58:12Z level=WARN service=auth-service env=prod event=login_failed user_id=u-221 reason=invalid_password ip=103.21.45.10
+2026-03-18T09:58:15Z level=WARN service=auth-service env=prod event=login_failed user_id=u-222 reason=invalid_password ip=103.21.45.10
+2026-03-18T09:58:18Z level=WARN service=auth-service env=prod event=login_failed user_id=u-223 reason=invalid_password ip=103.21.45.10
+2026-03-18T09:59:01Z level=INFO service=k8s-node-monitor env=prod node=ip-10-0-2-17 mem_used_pct=71 disk_used_pct=62 cpu_pct=54
+2026-03-18T09:59:28Z level=INFO service=api-gateway env=prod region=ap-southeast-1 req_id=gw-0011 method=GET path=/v1/orders/health status=200 latency_ms=39 ip=10.20.1.11
+2026-03-18T10:00:03Z level=WARN service=payments-api env=prod req_id=pay-0022 method=POST path=/v1/charge status=429 latency_ms=128 reason=rate_limit_upstream
+2026-03-18T10:00:09Z level=WARN service=payments-api env=prod req_id=pay-0023 method=POST path=/v1/charge status=429 latency_ms=136 reason=rate_limit_upstream
+2026-03-18T10:00:18Z level=INFO service=worker-invoice env=prod queue=invoice-jobs lag_ms=820 processed=35 failed=1
+2026-03-18T10:00:29Z level=WARN service=finance-api env=prod req_id=fin-0041 method=GET path=/v2/reports/daily status=504 latency_ms=5021
+2026-03-18T10:00:40Z level=WARN service=finance-api env=prod req_id=fin-0042 method=GET path=/v2/reports/daily status=504 latency_ms=4984
+2026-03-18T10:00:58Z level=ERROR service=api-gateway env=prod req_id=gw-0044 method=GET path=/v2/reports/daily status=502 latency_ms=5090 upstream=finance-api
+2026-03-18T10:01:07Z level=INFO service=db-proxy env=prod cluster=aurora-main cpu_pct=67 conn_used=311 conn_max=500
+2026-03-18T10:01:16Z level=WARN service=auth-service env=prod event=token_validation_failed reason=jwt_expired count=24 window_s=60
+2026-03-18T10:01:20Z level=WARN service=orders-api env=prod req_id=ord-0310 method=POST path=/v1/orders status=503 latency_ms=2988 error=dependency_timeout
+2026-03-18T10:01:22Z level=WARN service=orders-api env=prod req_id=ord-0311 method=POST path=/v1/orders status=503 latency_ms=3021 error=dependency_timeout
+2026-03-18T10:01:31Z level=ERROR service=worker-invoice env=prod queue=invoice-jobs lag_ms=2100 processed=14 failed=9 error=downstream_timeout
+2026-03-18T10:01:49Z level=WARN service=k8s-node-monitor env=prod node=ip-10-0-2-17 mem_used_pct=88 disk_used_pct=67 cpu_pct=81
+2026-03-18T10:02:05Z level=ERROR service=finance-api env=prod req_id=fin-0051 method=GET path=/v2/reports/daily status=500 latency_ms=7120 error=db_conn_pool_exhausted
+2026-03-18T10:02:07Z level=ERROR service=finance-api env=prod req_id=fin-0052 method=GET path=/v2/reports/daily status=500 latency_ms=6981 error=db_conn_pool_exhausted
+2026-03-18T10:02:11Z level=ERROR service=api-gateway env=prod req_id=gw-0058 method=GET path=/v2/reports/daily status=502 latency_ms=7210 upstream=finance-api
+2026-03-18T10:02:19Z level=WARN service=auth-service env=prod event=login_failed user_id=u-762 reason=invalid_password ip=103.21.45.10
+2026-03-18T10:02:22Z level=WARN service=auth-service env=prod event=login_failed user_id=u-763 reason=invalid_password ip=103.21.45.10
+2026-03-18T10:02:39Z level=ERROR service=db-proxy env=prod cluster=aurora-main cpu_pct=93 conn_used=489 conn_max=500 waiters=64
+2026-03-18T10:02:44Z level=ERROR service=orders-api env=prod req_id=ord-0330 method=POST path=/v1/orders status=500 latency_ms=4122 error=db_timeout
+2026-03-18T10:02:45Z level=ERROR service=orders-api env=prod req_id=ord-0331 method=POST path=/v1/orders status=500 latency_ms=4058 error=db_timeout
+2026-03-18T10:03:01Z level=INFO service=k8s-node-monitor env=prod node=ip-10-0-2-18 mem_used_pct=69 disk_used_pct=63 cpu_pct=57
+2026-03-18T10:03:11Z level=ERROR service=finance-api env=prod req_id=fin-0068 method=GET path=/v2/reports/daily status=500 latency_ms=8012 error=db_conn_pool_exhausted
+2026-03-18T10:03:22Z level=WARN service=worker-invoice env=prod queue=invoice-jobs lag_ms=4020 processed=8 failed=16
+2026-03-18T10:03:30Z level=ERROR service=kubelet env=prod node=ip-10-0-2-17 pod=finance-api-7b8d9 reason=OOMKilled restart_count=1
+2026-03-18T10:03:36Z level=INFO service=deploy-controller env=prod deployment=finance-api action=pod_restart initiated_by=system
+2026-03-18T10:03:49Z level=WARN service=api-gateway env=prod req_id=gw-0079 method=GET path=/v2/reports/daily status=503 latency_ms=4210 error=upstream_unavailable upstream=finance-api
+2026-03-18T10:04:03Z level=ERROR service=db-proxy env=prod cluster=aurora-main cpu_pct=96 conn_used=500 conn_max=500 waiters=97
+2026-03-18T10:04:12Z level=WARN service=orders-api env=prod req_id=ord-0351 method=POST path=/v1/orders status=503 latency_ms=3550 error=dependency_timeout
+2026-03-18T10:04:21Z level=ERROR service=payments-api env=prod req_id=pay-0092 method=POST path=/v1/charge status=500 latency_ms=3899 error=db_timeout
+2026-03-18T10:04:33Z level=WARN service=auth-service env=prod event=token_validation_failed reason=issuer_mismatch count=44 window_s=60
+2026-03-18T10:04:44Z level=ERROR service=api-gateway env=prod req_id=gw-0086 method=POST path=/v1/orders status=502 latency_ms=3766 upstream=orders-api
+2026-03-18T10:04:59Z level=ERROR service=finance-api env=prod req_id=fin-0090 method=GET path=/v2/reports/daily status=500 latency_ms=6999 error=db_conn_pool_exhausted
+2026-03-18T10:05:10Z level=INFO service=incident-bot env=prod severity=sev2 msg="Incident declared: elevated 5xx on finance-api and dependent services"
+2026-03-18T10:05:14Z level=INFO service=cloudtrail env=prod event=AssumeRole principal=ops-automation role=prod-incident-admin result=success
+2026-03-18T10:05:18Z level=WARN service=k8s-audit env=prod event=patch_configmap namespace=finance name=finance-runtime-config user=system:serviceaccount:ops:hotfix changed=feature_flag:finance-cache-fallback
+2026-03-18T10:05:21Z level=WARN service=sre-runbook env=prod action=scale_out target=finance-api replicas_before=4 replicas_after=6 result=success
+2026-03-18T10:05:22Z level=INFO service=cloudtrail env=prod event=UpdateConfig principal=ops-automation target=configmap/finance-runtime-config change_ticket=CHG-2026-1942 result=recorded
+2026-03-18T10:05:24Z level=INFO service=argocd env=prod app=finance-api sync_status=OutOfSync reason=live_state_diff
+2026-03-18T10:05:28Z level=INFO service=deploy-controller env=prod deployment=finance-api action=rolling_update reason=autoscale
+2026-03-18T10:05:40Z level=WARN service=db-proxy env=prod cluster=aurora-main cpu_pct=91 conn_used=500 conn_max=500 waiters=102
+2026-03-18T10:05:54Z level=INFO service=api-gateway env=prod req_id=gw-0101 method=GET path=/v2/reports/daily status=502 latency_ms=2990 upstream=finance-api
+2026-03-18T10:06:02Z level=WARN service=orders-api env=prod req_id=ord-0381 method=POST path=/v1/orders status=500 latency_ms=3322 error=db_timeout
+2026-03-18T10:06:15Z level=ERROR service=worker-invoice env=prod queue=invoice-jobs lag_ms=5110 processed=5 failed=22 error=downstream_timeout
+2026-03-18T10:06:31Z level=INFO service=k8s-node-monitor env=prod node=ip-10-0-2-17 mem_used_pct=84 disk_used_pct=67 cpu_pct=75
+2026-03-18T10:06:49Z level=WARN service=sre-runbook env=prod action=enable_feature_flag flag=finance-cache-fallback result=success
+2026-03-18T10:06:53Z level=INFO service=cloudtrail env=prod event=GetChangeTicket principal=ops-auditor change_ticket=CHG-2026-1942 result=success
+2026-03-18T10:07:03Z level=INFO service=finance-api env=prod req_id=fin-0112 method=GET path=/v2/reports/daily status=200 latency_ms=980
+2026-03-18T10:07:09Z level=INFO service=finance-api env=prod req_id=fin-0113 method=GET path=/v2/reports/daily status=200 latency_ms=912
+2026-03-18T10:07:15Z level=INFO service=api-gateway env=prod req_id=gw-0114 method=GET path=/v2/reports/daily status=200 latency_ms=1008 upstream=finance-api
+2026-03-18T10:07:21Z level=WARN service=db-proxy env=prod cluster=aurora-main cpu_pct=79 conn_used=428 conn_max=500 waiters=23
+2026-03-18T10:07:34Z level=INFO service=orders-api env=prod req_id=ord-0401 method=POST path=/v1/orders status=201 latency_ms=420
+2026-03-18T10:07:55Z level=INFO service=worker-invoice env=prod queue=invoice-jobs lag_ms=2800 processed=18 failed=4
+2026-03-18T10:08:08Z level=INFO service=auth-service env=prod event=token_validation_ok count=210 window_s=60
+2026-03-18T10:08:19Z level=INFO service=incident-bot env=prod severity=sev2 msg="Error rate improving after cache fallback + autoscale"
+2026-03-18T10:08:31Z level=INFO service=api-gateway env=prod req_id=gw-0133 method=POST path=/v1/orders status=201 latency_ms=512 upstream=orders-api
+2026-03-18T10:08:44Z level=INFO service=finance-api env=prod req_id=fin-0139 method=GET path=/v2/reports/daily status=200 latency_ms=760
+2026-03-18T10:09:02Z level=INFO service=db-proxy env=prod cluster=aurora-main cpu_pct=66 conn_used=301 conn_max=500 waiters=0
+2026-03-18T10:09:21Z level=INFO service=incident-bot env=prod severity=sev2 msg="Mitigated; monitor for 30 minutes before downgrade"
+{"ts":"2026-03-18T10:09:38Z","level":"WARN","service":"auth-service","env":"prod","event":"login_failed","user_id":"u-990","reason":"invalid_password","ip":"103.21.45.10"}
+{"ts":"2026-03-18T10:09:41Z","level":"WARN","service":"auth-service","env":"prod","event":"login_failed","user_id":"u-991","reason":"invalid_password","ip":"103.21.45.10"}
+{"ts":"2026-03-18T10:09:45Z","level":"INFO","service":"api-gateway","env":"prod","req_id":"gw-0147","method":"GET","path":"/health","status":200,"latency_ms":31}
+malformed_line_without_expected_structure service=unknown at=10:09:52
+2026-03-18T10:10:01Z level=INFO service=incident-bot env=prod severity=sev3 msg="Downgraded after stabilization"
+2026-03-18T10:10:07Z level=INFO service=api-gateway env=prod region=ap-southeast-1 req_id=gw-post-0001 method=GET path=/v2/reports/daily status=200 latency_ms=842 ip=10.20.1.20
+2026-03-18T10:10:13Z level=INFO service=finance-api env=prod region=ap-southeast-1 req_id=fin-post-0001 method=GET path=/v2/reports/daily status=200 latency_ms=731
+2026-03-18T10:10:19Z level=INFO service=orders-api env=prod region=ap-southeast-1 req_id=ord-post-0001 method=POST path=/v1/orders status=201 latency_ms=501

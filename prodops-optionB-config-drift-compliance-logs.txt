@@ -1,0 +1,100 @@
+2026-03-25T12:57:48Z level=INFO service=k8s-node-monitor env=prod node=ip-10-0-5-21 mem_used_pct=66 cpu_pct=49 disk_used_pct=59
+2026-03-25T12:57:54Z level=INFO service=api-gateway env=prod req_id=gw-b-pre-0010 method=POST path=/v1/guardrail/check status=200 latency_ms=233
+2026-03-25T12:58:00Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=49
+2026-03-25T12:58:06Z level=INFO service=sentinel-api env=prod req_id=sen-b-pre-0010 method=POST path=/v1/guardrail/check status=200 latency_ms=239
+2026-03-25T12:58:11Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=224 processed=56 failed=0
+2026-03-25T12:58:17Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Healthy
+2026-03-25T12:58:23Z level=INFO service=compliance-probe env=prod control=PII_REDACTION_BASELINE result=pass severity=high
+2026-03-25T12:58:29Z level=INFO service=api-gateway env=prod req_id=gw-b-pre-0011 method=GET path=/health status=200 latency_ms=28
+2026-03-25T12:58:34Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=toxicity result=pass latency_ms=58
+2026-03-25T12:58:40Z level=INFO service=sentinel-api env=prod req_id=sen-b-pre-0011 method=POST path=/v1/guardrail/check status=200 latency_ms=244
+2026-03-25T12:58:47Z level=INFO service=cloudtrail env=prod event=GetConfigMap principal=ops-observer result=success
+2026-03-25T12:58:53Z level=INFO service=elastic-agent env=prod stream=application-logs shipped=206 dropped=0 retry=0
+2026-03-25T12:58:58Z level=INFO service=api-gateway env=prod req_id=gw-b-pre-0012 method=POST path=/v1/guardrail/check status=200 latency_ms=229
+2026-03-25T12:59:04Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=47
+2026-03-25T12:59:09Z level=INFO service=sentinel-api env=prod req_id=sen-b-pre-0012 method=POST path=/v1/guardrail/check status=200 latency_ms=235
+2026-03-25T12:59:14Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=229 processed=57 failed=0
+2026-03-25T12:59:20Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Healthy
+2026-03-25T12:59:26Z level=INFO service=hpa-controller env=prod deployment=sentinel-api replicas=4 cpu_target_pct=65 current_cpu_pct=61
+2026-03-25T12:59:31Z level=INFO service=compliance-probe env=prod control=SBOM_INGESTION result=pass severity=medium
+2026-03-25T12:59:37Z level=INFO service=k8s-audit env=prod event=service_read namespace=sentinel name=sentinel-api user=system:serviceaccount:ops:observer
+2026-03-25T12:59:42Z level=INFO service=api-gateway env=prod req_id=gw-b-pre-0013 method=GET path=/health status=200 latency_ms=27
+2026-03-25T12:59:48Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=46
+2026-03-25T12:59:54Z level=INFO service=sentinel-api env=prod req_id=sen-b-pre-0013 method=POST path=/v1/guardrail/check status=200 latency_ms=232
+2026-03-25T13:00:02Z level=INFO service=api-gateway env=prod req_id=gw-b-0001 method=GET path=/health status=200 latency_ms=28
+2026-03-25T13:00:08Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=52
+2026-03-25T13:00:15Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=210 processed=61 failed=0
+2026-03-25T13:01:01Z level=INFO service=k8s-audit env=prod event=deployment_read namespace=sentinel user=system:serviceaccount:ops:observer
+2026-03-25T13:01:30Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Healthy
+2026-03-25T13:02:06Z level=WARN service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=warn reason=regex_fallback_used count=3 window_s=60
+2026-03-25T13:02:20Z level=INFO service=api-gateway env=prod req_id=gw-b-0012 method=POST path=/v1/guardrail/check status=200 latency_ms=180
+2026-03-25T13:03:02Z level=INFO service=terraform-cloud env=prod workspace=sentinel-prod run_id=tf-8842 action=plan drift_detected=false
+2026-03-25T13:03:29Z level=INFO service=cloudtrail env=prod event=AssumeRole principal=ops-automation role=prod-deployer result=success
+2026-03-25T13:04:14Z level=WARN service=api-gateway env=prod req_id=gw-b-0032 method=POST path=/v1/guardrail/check status=429 latency_ms=121 reason=rate_limit_backend
+2026-03-25T13:04:20Z level=INFO service=hpa-controller env=prod deployment=sentinel-api replicas=4 cpu_target_pct=65 current_cpu_pct=62
+2026-03-25T13:04:51Z level=WARN service=sentinel-api env=prod req_id=sen-b-0041 method=POST path=/v1/guardrail/check status=503 latency_ms=2501 error=upstream_timeout
+2026-03-25T13:05:04Z level=INFO service=argocd env=prod app=sentinel-api sync_status=OutOfSync health=Progressing
+2026-03-25T13:05:12Z level=WARN service=k8s-audit env=prod event=patch_deployment namespace=sentinel deployment=sentinel-api user=system:serviceaccount:ops:hotfix changed=env:GUARDRAIL_MODE
+2026-03-25T13:05:13Z level=INFO service=k8s-audit env=prod event=patch_deployment namespace=sentinel deployment=sentinel-api user=system:serviceaccount:ops:hotfix changed=resources.limits.memory
+2026-03-25T13:05:16Z level=INFO service=argocd env=prod app=sentinel-api sync_status=OutOfSync reason=live_state_diff
+2026-03-25T13:05:22Z level=ERROR service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=fail reason=policy_disabled_by_config key=GUARDRAIL_MODE value=compat
+2026-03-25T13:05:29Z level=ERROR service=compliance-probe env=prod control=PII_REDACTION_BASELINE result=failed severity=high
+2026-03-25T13:05:31Z level=ERROR service=api-gateway env=prod req_id=gw-b-0058 method=POST path=/v1/guardrail/check status=500 latency_ms=3102 upstream=sentinel-api
+2026-03-25T13:05:36Z level=WARN service=litmus-runner env=prod queue=test-jobs lag_ms=1800 processed=27 failed=8
+2026-03-25T13:05:41Z level=WARN service=k8s-node-monitor env=prod node=ip-10-0-5-21 mem_used_pct=83 cpu_pct=79 disk_used_pct=66
+2026-03-25T13:05:55Z level=ERROR service=sentinel-api env=prod req_id=sen-b-0061 method=POST path=/v1/guardrail/check status=500 latency_ms=3902 error=oom_risk_rejected_batch
+2026-03-25T13:06:02Z level=ERROR service=kubelet env=prod node=ip-10-0-5-21 pod=sentinel-api-74c89 reason=OOMKilled restart_count=1
+2026-03-25T13:06:09Z level=WARN service=incident-bot env=prod severity=sev2 msg="Guardrail checks degraded; possible policy bypass"
+2026-03-25T13:06:18Z level=INFO service=sre-runbook env=prod action=cordon_unsafe_config flag=GUARDRAIL_MODE value=compat result=success
+2026-03-25T13:06:28Z level=INFO service=sre-runbook env=prod action=argocd_sync app=sentinel-api mode=hard result=started
+2026-03-25T13:06:43Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Progressing
+2026-03-25T13:06:56Z level=WARN service=kyverno env=prod policy=require-memory-limits namespace=sentinel resource=deployment/sentinel-api result=violation
+2026-03-25T13:07:11Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=66
+2026-03-25T13:07:24Z level=INFO service=api-gateway env=prod req_id=gw-b-0088 method=POST path=/v1/guardrail/check status=200 latency_ms=721 upstream=sentinel-api
+2026-03-25T13:07:39Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=920 processed=44 failed=3
+2026-03-25T13:07:54Z level=INFO service=compliance-probe env=prod control=PII_REDACTION_BASELINE result=pass severity=high
+2026-03-25T13:08:05Z level=INFO service=incident-bot env=prod severity=sev2 msg="Stabilizing after config rollback + Argo sync"
+2026-03-25T13:08:22Z level=INFO service=api-gateway env=prod req_id=gw-b-0102 method=POST path=/v1/guardrail/check status=200 latency_ms=402
+2026-03-25T13:08:49Z level=INFO service=cloudtrail env=prod event=UpdateDeployment principal=ops-automation change_ticket=CHG-2026-2211 result=recorded
+{"ts":"2026-03-25T13:09:03Z","level":"WARN","service":"auth-service","env":"prod","event":"login_failed","user_id":"u-1091","ip":"185.17.22.8"}
+{"ts":"2026-03-25T13:09:09Z","level":"WARN","service":"auth-service","env":"prod","event":"login_failed","user_id":"u-1092","ip":"185.17.22.8"}
+2026-03-25T13:09:21Z level=INFO service=incident-bot env=prod severity=sev3 msg="Mitigated; post-incident RCA required"
+bad_line this is intentionally malformed to test parser resilience
+2026-03-25T13:09:51Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Healthy
+2026-03-25T13:09:58Z level=INFO service=api-gateway env=prod req_id=gw-b-post-0001 method=POST path=/v1/guardrail/check status=200 latency_ms=398
+2026-03-25T13:10:04Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=63
+2026-03-25T13:10:10Z level=INFO service=sentinel-api env=prod req_id=sen-b-post-0001 method=POST path=/v1/guardrail/check status=200 latency_ms=411
+2026-03-25T13:10:16Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=701 processed=41 failed=1
+2026-03-25T13:10:22Z level=INFO service=compliance-probe env=prod control=PII_REDACTION_BASELINE result=pass severity=high
+2026-03-25T13:10:27Z level=INFO service=cloudtrail env=prod event=GetChangeTicket principal=ops-auditor change_ticket=CHG-2026-2211 result=success
+2026-03-25T13:10:33Z level=INFO service=k8s-audit env=prod event=deployment_read namespace=sentinel deployment=sentinel-api user=system:serviceaccount:ops:observer
+2026-03-25T13:10:39Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Healthy
+2026-03-25T13:10:45Z level=WARN service=auth-service env=prod event=login_failed user_id=u-1093 reason=invalid_password ip=185.17.22.8
+2026-03-25T13:10:50Z level=INFO service=api-gateway env=prod req_id=gw-b-post-0002 method=GET path=/health status=200 latency_ms=29
+2026-03-25T13:10:57Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=prompt-injection result=pass latency_ms=57
+2026-03-25T13:11:03Z level=INFO service=sentinel-api env=prod req_id=sen-b-post-0002 method=POST path=/v1/guardrail/check status=200 latency_ms=382
+2026-03-25T13:11:09Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=611 processed=46 failed=0
+2026-03-25T13:11:15Z level=INFO service=kyverno env=prod policy=require-memory-limits namespace=sentinel resource=deployment/sentinel-api result=pass
+2026-03-25T13:11:20Z level=INFO service=elastic-agent env=prod stream=application-logs shipped=244 dropped=0 retry=0
+2026-03-25T13:11:27Z level=INFO service=api-gateway env=prod req_id=gw-b-post-0003 method=POST path=/v1/guardrail/check status=200 latency_ms=365
+2026-03-25T13:11:32Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=61
+2026-03-25T13:11:38Z level=INFO service=sentinel-api env=prod req_id=sen-b-post-0003 method=POST path=/v1/guardrail/check status=200 latency_ms=354
+2026-03-25T13:11:44Z level=INFO service=k8s-node-monitor env=prod node=ip-10-0-5-21 mem_used_pct=69 cpu_pct=53 disk_used_pct=60
+2026-03-25T13:11:50Z level=INFO service=incident-bot env=prod severity=sev3 msg="Residual latency but controls restored"
+2026-03-25T13:11:56Z level=INFO service=compliance-probe env=prod control=ACCESS_LOG_RETENTION result=pass severity=medium
+2026-03-25T13:12:02Z level=INFO service=cloudtrail env=prod event=ListRoleBindings principal=ops-auditor result=success
+2026-03-25T13:12:08Z level=INFO service=argocd env=prod app=sentinel-worker sync_status=Synced health=Healthy
+2026-03-25T13:12:14Z level=INFO service=api-gateway env=prod req_id=gw-b-post-0004 method=POST path=/v1/guardrail/check status=200 latency_ms=349
+2026-03-25T13:12:20Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=toxicity result=pass latency_ms=56
+2026-03-25T13:12:26Z level=INFO service=sentinel-api env=prod req_id=sen-b-post-0004 method=POST path=/v1/guardrail/check status=200 latency_ms=341
+2026-03-25T13:12:31Z level=INFO service=litmus-runner env=prod queue=test-jobs lag_ms=520 processed=49 failed=0
+2026-03-25T13:12:37Z level=INFO service=kyverno env=prod policy=disallow-latest-tag namespace=sentinel resource=deployment/sentinel-api result=pass
+2026-03-25T13:12:43Z level=WARN service=auth-service env=prod event=token_validation_failed reason=issuer_mismatch count=2 window_s=60
+2026-03-25T13:12:48Z level=INFO service=api-gateway env=prod req_id=gw-b-post-0005 method=GET path=/health status=200 latency_ms=28
+2026-03-25T13:12:54Z level=INFO service=sentinel-policy env=prod event=policy_eval policy=pii-redaction result=pass latency_ms=60
+2026-03-25T13:13:00Z level=INFO service=sentinel-api env=prod req_id=sen-b-post-0005 method=POST path=/v1/guardrail/check status=200 latency_ms=336
+2026-03-25T13:13:06Z level=INFO service=compliance-probe env=prod control=PII_REDACTION_BASELINE result=pass severity=high
+2026-03-25T13:13:12Z level=INFO service=cloudtrail env=prod event=DescribeDeployment principal=ops-auditor result=success
+2026-03-25T13:13:18Z level=INFO service=k8s-audit env=prod event=configmap_read namespace=sentinel name=sentinel-runtime-config user=system:serviceaccount:ops:observer
+2026-03-25T13:13:23Z level=INFO service=argocd env=prod app=sentinel-api sync_status=Synced health=Healthy
+2026-03-25T13:13:29Z level=INFO service=api-gateway env=prod req_id=gw-b-post-0006 method=POST path=/v1/guardrail/check status=200 latency_ms=324
